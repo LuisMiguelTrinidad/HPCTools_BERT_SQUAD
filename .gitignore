@@ -1,2 +1,5 @@
 .venv
+.zed
+.vscode
 **/results/*
+**/__pycache__/*
